@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="de" data-mode="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="description" content="LucidChess – Partieanalyse, Auswertung und Training für deine Chess.com-Partien." />
+  <meta name="theme-color" content="#17191c" />
+  <meta name="color-scheme" content="dark light" />
+  <!-- iOS-PWA -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="LucidChess" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+  <!-- iOS-Startbildschirme (erzeugt mit npm run icons) -->
+  <link rel="apple-touch-startup-image" href="./splash/splash-1290x2796.png" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" />
+  <link rel="apple-touch-startup-image" href="./splash/splash-1179x2556.png" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" />
+  <link rel="apple-touch-startup-image" href="./splash/splash-1284x2778.png" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" />
+  <link rel="apple-touch-startup-image" href="./splash/splash-1170x2532.png" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" />
+  <link rel="apple-touch-startup-image" href="./splash/splash-1242x2688.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" />
+  <link rel="apple-touch-startup-image" href="./splash/splash-828x1792.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" />
+  <link rel="apple-touch-startup-image" href="./splash/splash-1125x2436.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" />
+  <link rel="apple-touch-startup-image" href="./splash/splash-750x1334.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" />
+  <link rel="apple-touch-startup-image" href="./splash/splash-1640x2360.png" media="(device-width: 820px) and (device-height: 1180px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" />
+  <link rel="apple-touch-startup-image" href="./splash/splash-1668x2388.png" media="(device-width: 834px) and (device-height: 1194px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" />
+  <link rel="apple-touch-startup-image" href="./splash/splash-2048x2732.png" media="(device-width: 1024px) and (device-height: 1366px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" />
+  <title>LucidChess</title>
+  <script>
+    // Früh angewendetes Theme, damit beim Start nichts aufblitzt
+    try {
+      var m = localStorage.getItem('sb.resolvedMode');
+      var b = JSON.parse(localStorage.getItem('sb.settings') || '{}').background;
+      var l = (localStorage.getItem('sb.resolvedLook') || 'analysebrett|flat').split('|');
+      if (m) document.documentElement.dataset.mode = m;
+      document.documentElement.dataset.look = l[0];
+      document.documentElement.dataset.style = l[1] || 'flat';
+      if (b) document.documentElement.dataset.bgEarly = b;
+    } catch (e) {}
+  </script>
+  <script type="module" crossorigin src="./assets/index-BkkDF0ug.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Bf3WRbfX.css">
+</head>
+<body>
+  <div id="bg" class="bgfx" aria-hidden="true"></div>
+  <div id="app"></div>
+</body>
+</html>

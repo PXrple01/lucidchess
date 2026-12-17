@@ -1,0 +1,28 @@
+3D-Modelle für LucidChess
+=========================
+
+Erzeugt mit Meshy (Text zu 3D, Vorschau + Textur mit PBR-Karten), Dezember 2026.
+Danach verkleinert mit gltf-transform 4:
+
+  gltf-transform optimize <in>.glb <out>.glb --compress meshopt --texture-compress webp --texture-size 1024 --simplify false
+
+Datei        Verwendung                                   Beschreibung (Meshy-Prompt, gekürzt)
+king.glb     Menü-Anhänger "Profil", Sammelkarte          Schachkönig, Staunton-Stil, Elfenbeinlack, Goldband und -kreuz
+knight.glb   Menü-Anhänger "Training", Levelkarte         Schachspringer, Staunton-Stil, Elfenbeinlack, Goldring
+rook.glb     Menü-Anhänger "Einstellungen", Werkstatt     Schachturm mit Zinnen und Bogentür, Elfenbeinlack, Goldring
+             (wird im Code zu Ebenholz getönt)
+trophy.glb   Menü-Anhänger "Dashboard", Pokal-Sockel      Goldpokal mit zwei Henkeln, Deckel und Stern
+clock.glb    Menü-Anhänger "Partien", große Schachuhr     Schachuhr-Gehäuse aus Nussbaum, zwei leere Fenster mit Messingring
+bench.glb    Werkstatt (Einstellungen)                    kleine Werkbank aus Nussbaum auf zwei Böcken
+gear.glb     Werkstatt (Einstellungen)                    Messing-Zahnrad, liegend
+casket.glb   Startseite: Schatulle mit Schlüsselbund      Schmuckschatulle aus Nussbaum mit Messingecken und Schlüsselloch
+             (im Code an der Deckelfuge geteilt, Deckel klappt auf)
+pawn.glb     Sammel-Anhänger "Bauer", Waage               Schachbauer, Staunton-Stil (nur Form, Material im Code)
+bishop.glb   Sammel-Anhänger "Läufer"                     Schachläufer, Staunton-Stil (nur Form, Material im Code)
+queen.glb    Sammel-Anhänger "Dame"                       Schachdame, Staunton-Stil (nur Form, Material im Code)
+scalestand.glb  Waage auf der Partie-Seite (Ständer)      Waagen-Ständer: Holzfuß und Messingsäule (nur Form,
+                                                          im Code in Holz- und Messingteil geteilt)
+
+pawn, bishop, queen und scalestand sind Meshy-Vorschauen ohne Textur; ihre Materialien setzt src/world/glb.js.
+
+Feste Punkte (Uhrfenster, Deckelfuge der Schatulle, Drehpunkt der Waage) stehen in src/world/glb.js (ANCHORS).

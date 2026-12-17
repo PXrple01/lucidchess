@@ -1,0 +1,1 @@
+import{e as a,n as i}from"./index-ezZ4gWFr.js";const n=s=>`<svg class="fig" viewBox="0 0 100 100" aria-hidden="true"><use href="#pc-w${s}"/></svg><span class="sr-only">${s}</span>`;function c(s){const t=a(s);return i.get("notation")==="letters"?t:t.replace(/^([KQRBN])/,(r,e)=>n(e)).replace(/=([QRBN])/,(r,e)=>`=${n(e)}`)}export{c as s};

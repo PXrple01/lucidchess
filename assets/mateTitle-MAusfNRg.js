@@ -1,0 +1,5 @@
+import{ai as p,e as m}from"./index-DhN7myv4.js";function w(s=""){return p(`<div class="fin-title">
+    <span class="fin-word">${[..."SCHACHMATT"].map((e,n)=>`<i style="--i:${n}">${e}</i>`).join("")}</span>
+    <span class="fin-rule"></span>
+    ${s?`<span class="fin-sub">${m(s)}</span>`:""}
+  </div>`)}function M(s,e,{still:n=!1,seeking:r=!1}={}){s.classList.toggle("is-still",n),s.classList.toggle("is-on",n||e>=0)}function $(s,e,n,r,c,u){const h="abcdefgh".indexOf(e[0]),g=Number(e[1]),f=[];for(let t=-1;t<=1;t++)for(let i=-1;i<=1;i++){const l=h+t,a=g+i;(t||i)&&l>=0&&l<=7&&a>=1&&a<=8&&f.push("abcdefgh"[l]+a)}const d=t=>s.get(t)?.color===u;if(n.length===1&&c.type==="n"&&f.every(d))return"Ersticktes Matt";if(r?.promotion&&n.includes(r.to))return"Matt durch Umwandlung";if(n.length>1)return"Doppelschach-Matt";if(r?.to&&!n.includes(r.to))return"Abzugsmatt";const o=u==="w"?"1":"8";if(e[1]===o&&"rq".includes(c.type)&&n[0][1]===o){const t=f.filter(i=>i[1]!==o);if(t.length&&t.filter(d).length>=Math.min(2,t.length))return"Grundreihenmatt"}return""}export{w as a,$ as m,M as s};
